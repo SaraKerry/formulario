@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/stylles.css">
+    <title>Jogo- cadastro</title>
+
+</head>
+
+
+<body>
+    <img id="home" src="/atvFormulario/site1/imagem/foto.png" width="1" height="1">
+    <main>
+        <section class="formulario-section">
+            <h1>Cadastro</h1>
+
+            <form method="get" action="formulario.php">
+                <fieldset>
+                    <legend>Dados Pessoais</legend>
+
+                    <label for="nome">nome completo</label>
+                    <input type="text" id="nome" name="nome" required>
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="telefone">telefone</label>
+                    <input class="um" type="tel" id="telefone" name="telefone" required>
+
+                    <label for="data" >Data de Aniversario</label>
+                    <input class="uma" type="date" id="data" name="data" required>
+
+                    <label for="senha">senha</label>
+                    <input type="password" id="senha" name="senha" required>
+
+                    <label for="confsenha">Confirmação senha</label>
+                    <input type="password" id="confsenha" name="confsenha" required>
+
+                </fieldset>
+                <fieldset>
+                    <legend>Informações Adicionais</legend>
+                    
+                    <label>Aceita receber notificação</label>
+                    <div class="radios-group">
+                        <input type="radio" id="sim" name="confirmação" value="sim">
+                        <label for="sim">sim</label>
+
+                        <input type="radio" id="não" name="confirmação" value="não">
+                        <label for="não">não</label>
+                    </div>
+                </fieldset>
+                <div class="botoes">
+                    <button type="submit">enviar cadastro</button>
+                    <button type="reset">cancelar</button>
+
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;2025 Jogo. Todos os direitos reservados.</p>
+    </footer>
+    
+</body>
+</html>
